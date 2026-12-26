@@ -22,8 +22,8 @@ android {
         applicationId = project.findProperty("testApplicationId") as String? ?: "com.qingzhang.ledger"
         minSdk = 24
         targetSdk = 34
-        versionCode = (project.findProperty("versionCodeOverride") as String?)?.toInt() ?: 24
-        versionName = (project.findProperty("versionNameOverride") as String?) ?: "0.4.2"
+        versionCode = (project.findProperty("versionCodeOverride") as String?)?.toInt() ?: 25
+        versionName = (project.findProperty("versionNameOverride") as String?) ?: "1.0.0"
         buildConfigField(
             "String",
             "UPDATE_API_URL",

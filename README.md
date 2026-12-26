@@ -4,11 +4,11 @@
 
 轻账是一款原创的 Android 本地记账应用，基于 **Kotlin + Jetpack Compose（Material 3）** 开发，包名 `com.qingzhang.ledger`。
 
-- **当前正式版**：`v0.4.2`（`versionCode 24`），最低支持 Android 7.0（`minSdk 24`）。
+- **当前正式版**：`v1.0.0`（`versionCode 25`），最低支持 Android 7.0（`minSdk 24`）。
 - **本地优先**：日常账本数据保存在应用私有目录 `files/ledger.json`，平时记账不上传服务器；无会员、无广告。
 - **桌面卡片与人情往来**：支持 2×2「轻账 · 快捷记一笔」桌面小组件，以及设置页内的「人情簿」。
 - **在线更新**：内置从本仓库 GitHub Releases 检查并安装新版本的能力，仅在用户手动操作时访问 GitHub（Manifest 仅声明 `INTERNET` 与 `REQUEST_INSTALL_PACKAGES` 两个普通权限）。
-- **下载正式版 APK**：前往 [Releases](https://github.com/leelixu/Qingzhang-ledger-App/releases) 页面下载附件 `qingzhang-v0.4.2-release.apk`（正式版 APK 以 Release 附件形式发布，不放进源码目录）。
+- **下载正式版 APK**：前往 [Releases](https://github.com/leelixu/Qingzhang-ledger-App/releases) 页面下载附件 `qingzhang-v1.0.0-release.apk`（正式版 APK 以 Release 附件形式发布，不放进源码目录）。
 
 ## 功能简要描述
 
@@ -114,11 +114,11 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ### 5. 发布新版本供 App 在线更新（可选）
 
-1. 在 `app/build.gradle.kts` 中递增 `versionCode` 并修改 `versionName`（例如 `0.4.3`），按上面步骤构建已签名的 Release APK。
+1. 在 `app/build.gradle.kts` 中递增 `versionCode` 并修改 `versionName`（例如 `1.0.1`），按上面步骤构建已签名的 Release APK。
 2. 推送到 GitHub 后，在仓库创建正式 Release：
-   - Tag 使用 `v0.4.3`（必须与 APK 内 `versionName` 完全一致）；
+   - Tag 使用 `v1.0.1`（必须与 APK 内 `versionName` 完全一致）；
    - 不要勾选 Draft 或 Pre-release；
-   - 将 APK 作为附件上传（建议命名为 `qingzhang-v0.4.3-release.apk`）。
+   - 将 APK 作为附件上传（建议命名为 `qingzhang-v1.0.1-release.apk`）。
 3. App 内的「在线更新」读取 `releases/latest` 接口，即可检测到新版本并完成校验、备份与下载。
 
 ## 许可协议
