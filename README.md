@@ -120,3 +120,14 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
    - 不要勾选 Draft 或 Pre-release；
    - 将 APK 作为附件上传（建议命名为 `qingzhang-v0.4.3-release.apk`）。
 3. App 内的「在线更新」读取 `releases/latest` 接口，即可检测到新版本并完成校验、备份与下载。
+
+## 许可协议
+
+本项目源码采用 **PolyForm Noncommercial License 1.0.0** 授权（协议原文见 [`LICENSE`](LICENSE)）。
+
+- **允许**：查看与下载源码、个人学习/研究/测试/业余项目等非商业用途，非商业目的的修改与二次开发，以及非商业目的的复制与再分发；教育、科研、慈善、环保、政府等非商业机构亦可使用。
+- **禁止**：一切商业用途（包括但不限于售卖本软件、用于商业公司盈利业务、嵌入商业产品收费获利等）。如需商业使用，须事先取得作者单独书面授权。
+- **再分发义务**：向他人提供本软件或其任何部分的副本时，须一并提供 `LICENSE` 条款副本（或上方协议链接）以及本仓库中的版权声明行。
+- 说明：PolyForm Noncommercial 属于“源码公开的非商业许可证”（source-available），因限制商业使用而不属于 OSI 严格定义的开源许可证；中文说明仅供理解参考，法律适用以 `LICENSE` 英文原文为准。
+
+Required Notice: Copyright (c) 2026 leelixu
