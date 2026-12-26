@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻账</string>
+    <string name="widget_name">轻账 · 快捷记一笔</string>
+    <string name="widget_description">2×2 桌面卡片：显示今日记账笔数，一键记一笔或点分类快速记账</string>
+    <string name="widget_brand">轻账</string>
+    <string name="widget_today_count">今日 %1$d 笔</string>
+    <string name="widget_today_zero">今日 0 笔</string>
+    <string name="widget_add">＋ 记一笔</string>
+</resources>

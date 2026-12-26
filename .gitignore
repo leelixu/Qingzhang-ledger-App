@@ -1,0 +1,33 @@
+# Android Studio / IntelliJ / local SDK path
+.idea/
+*.iml
+local.properties
+.vscode/
+
+# Gradle / Kotlin build caches and outputs
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Signing secrets — NEVER commit to public GitHub
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Packaged binaries / release attachments / archives
+*.apk
+*.aab
+*.ap_
+*.zip
+dist/
+
+# Real personal ledger and JSON backup exports
+ledger.json
+ledger.*.json
+*backup*.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
